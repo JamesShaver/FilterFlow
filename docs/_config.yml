@@ -3,4 +3,5 @@ plugins:
 - jekyll-remote-theme
 title: FilterFlow
 description: A powerful Chrome extension that replaces Gmail's filter settings with an intuitive drag-and-drop Side Panel interface.
-baseurl: ""
+baseurl: "/FilterFlow"
+url: "https://jamesshaver.github.io"
